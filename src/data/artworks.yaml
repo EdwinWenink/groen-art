@@ -457,10 +457,7 @@ mysterie:
   full: Mysterie/Groot/60x60Acryl-op-doekCirkel-of-Life.JPG
   dimensions: 60x60
 skylines:
-- name: Nevel
-  full: Skylines/Groot/Nevel.jpg
-  dimensions: 40x100
-  materials: Acryl op doek
+
 - name: Skyline Huissen
   full: Skylines/Groot/Skyline Huissen.jpg
   dimensions: 40x60
